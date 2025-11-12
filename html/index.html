@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solución taller #5">
+  <meta name="author" content="Fandy Guerra Jaraba">
+  <title>Dragon Ball Z</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header>
+    <img src="../recursos/imagenes/logo_dragonballapi.webp" alt="logo Dragon Ball API">
+    <h1>The Dragon Ball API</h1>
+  </header>
+  <main>
+    <div id="characterGrid" aria-live="polite"></div>
+  </main>
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detail-name">
+      <div class="detail-top">
+        <img id="detail-image" alt="">
+        <div class="detail-right">
+          <h3 id="detail-name"></h3>
+          <div id="detail-meta" class="detail-meta"></div>
+        </div>
+      </div>
+
+      <p id="detail-desc" class="detail-desc"></p>
+
+      <section class="transformations" id="transformations" hidden>
+        <h4 id="tf-title">Transformaciones</h4>
+        <div class="transformations-list" id="transformations-list"></div>
+      </section>
+
+      <button id="close-overlay" class="close-btn" type="button">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="../js/utilidades.js" defer></script>
+</body>
+</html>
+
+
+
